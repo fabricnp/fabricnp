@@ -36,7 +36,7 @@ AI is evolving fast. The Age of Ultron feels closer than ever. Maybe this world 
 
 <p>
   <a href="https://www.youtube.com/"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
-  <a href="https://chatgpt.com/"><img src="./assets/chatgpt-mark.svg" width="20" height="20" alt=""><img src="https://img.shields.io/badge/ChatGPT-212121?style=flat-square" alt="ChatGPT"></a>
+  <a href="https://chatgpt.com/"><img src="./assets/chatgpt-mark-box.svg" width="20" height="20" alt=""><img src="https://img.shields.io/badge/ChatGPT-6d28d9?style=flat-square" alt="ChatGPT"></a>
   <a href="https://gemini.google.com/"><img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"></a>
   <a href="https://claude.ai/"><img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude"></a>
 </p>
