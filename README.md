@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero-dark.svg">
-  <img src="./assets/profile-hero-light.svg" alt="Bibek Mishra, a computer science student, dreaming of diving into space. The animated ASCII black hole and Santa hat are part of the banner.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero-dark.gif">
+  <img src="./assets/profile-hero-light.gif" alt="Bibek Mishra, a computer science student, dreaming of diving into space. The animated ASCII black hole and Santa hat are part of the banner.">
 </picture>
 
 <h1>Hey, I’m Bibek.</h1>
